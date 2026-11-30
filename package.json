@@ -10,5 +10,13 @@
   },
   "devDependencies": {
     "style-dictionary": "^5.7.0"
+  },
+  "overrides": {
+    "@bundled-es-modules/glob": {
+      "glob": "^14.0.7"
+    },
+    "glob": {
+      "minimatch": "^11.0.9"
+    }
   }
 }
