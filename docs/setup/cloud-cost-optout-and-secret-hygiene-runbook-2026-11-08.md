@@ -1,5 +1,7 @@
 # Cloud Cost Opt-out + Secret Hygiene Runbook (2026-11-08)
 
+> **Superseded for current state on 2026-12-08** by [`project-freeze-2026-12-08.md`](project-freeze-2026-12-08.md): Upstash and Railway were removed outright (Upstash has no free tier for this store), GCP billing was unlinked, AWS closed, and all LLM keys revoked. This file remains the historical audit.
+
 > **Goal:** run every cloud/SaaS service FitMe uses on its **free tier**. Keep each service
 > alive, turn off billable add-ons and set spend to $0. **Nothing is deleted.** The second
 > goal is to confirm that no token or key was compromised.

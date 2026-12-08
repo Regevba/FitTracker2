@@ -5,6 +5,8 @@
 
 # FitMe
 
+> **🧊 PROJECT FROZEN (2026-12-08).** All paid cloud services are shut down, credentials revoked, and scheduled jobs stopped. The public site stays live on Vercel Hobby. Full record + restart guide: [`docs/setup/project-freeze-2026-12-08.md`](docs/setup/project-freeze-2026-12-08.md).
+
 **The iPhone-first fitness command center that unifies training, nutrition, recovery, and body composition into a single privacy-first experience — powered by federated AI.**
 
 FitMe replaces your training log, meal tracker, and recovery dashboard with one app that knows what you should do today — without ever seeing your private health data.
