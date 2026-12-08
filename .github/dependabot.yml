@@ -83,12 +83,13 @@ updates:
   # /website + /dashboard (Astro sites) — security updates only
   # ─────────────────────────────────────────────────────────────
   # limit 0 = no routine version-update PRs; Dependabot *security* updates
-  # still open for these dirs and DO honor the ignore list below.
-  # astro 6→7 (+ @astrojs/vercel 10→11) is a known-broken upgrade here
-  # (rolldown × tailwind-v4, observed pattern W29) and no CI builds these
-  # sites, so a green check doesn't validate it. Dependabot re-opened it 5×
-  # (#1097 #1105 #1198 #1199 #1215). The critical astro advisories stay open in
-  # the Security tab until a dedicated astro-7 migration removes this ignore.
+  # still open for these dirs.
+  # History: astro 6→7 was held (rolldown × tailwind-v4, W29) via a semver-major
+  # ignore that also blocked the critical astro advisories. Migrated to astro 7
+  # on 2026-11-30 (upstream fixed; both sites build with tailwind CSS verified),
+  # so the ignore is removed. NOTE: no CI builds these sites — a green check does
+  # NOT validate an astro/@astrojs bump; run `npm run build` in the subdir and
+  # confirm the emitted _astro/*.css contains tailwind output before merging.
   - package-ecosystem: "npm"
     directory: "/website"
     schedule:
@@ -97,11 +98,6 @@ updates:
       time: "06:00"
       timezone: "Etc/UTC"
     open-pull-requests-limit: 0
-    ignore:
-      - dependency-name: "astro"
-        update-types: ["version-update:semver-major"]
-      - dependency-name: "@astrojs/*"
-        update-types: ["version-update:semver-major"]
 
   - package-ecosystem: "npm"
     directory: "/dashboard"
@@ -111,8 +107,3 @@ updates:
       time: "06:00"
       timezone: "Etc/UTC"
     open-pull-requests-limit: 0
-    ignore:
-      - dependency-name: "astro"
-        update-types: ["version-update:semver-major"]
-      - dependency-name: "@astrojs/*"
-        update-types: ["version-update:semver-major"]
