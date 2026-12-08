@@ -143,6 +143,25 @@
       "indeterminate": [],
       "action": "noop_existing_issue_unchanged",
       "issue_number": 976
+    },
+    {
+      "run_at": "2026-12-08T00:00:00Z",
+      "candidates_count": 1,
+      "candidates": [
+        {
+          "feature": "t4-ios-snapshot-testing",
+          "branch": "chore/fit152-snapshot-testing",
+          "merge_commit": "27efaaa3",
+          "merged_at": "2026-07-04",
+          "days_stale": 157,
+          "last_log_event": "2026-07-18T09:57:23Z",
+          "note": "Project freeze date (2026-12-08). All 3 tasks complete in state.json. Branch merged PR #843 on 2026-07-04. No log events since 2026-07-18 (143 days). Issue #976 open since 2026-07-27 (19+ weeks). A prior session today (commit 04ba7eb, not pushed) also created an entry 8; this supersedes it in the on-disk ledger. Candidate list unchanged from all prior runs. This is the last automated sweep entry before the project freeze stops scheduled jobs."
+        }
+      ],
+      "indeterminate": [],
+      "action": "noop_existing_issue_unchanged",
+      "issue_number": 976,
+      "freeze_note": "Project frozen 2026-12-08 per CLAUDE.md. This entry and entry 8 (prior session, 04ba7eb, unpushed) both cover this sweep date. Scheduled jobs stopped after this run."
     }
   ]
 }
