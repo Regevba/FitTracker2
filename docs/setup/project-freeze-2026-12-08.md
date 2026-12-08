@@ -78,6 +78,16 @@ PR-triggered CI workflows (build, test, integrity) remain enabled: they only run
 
 Do these in order; each is independent of the ones after it.
 
+### 5.0 Local tooling removed on 2026-12-08 (restore before step 1)
+
+To free ~19 GB of internal storage during the freeze, these regenerable items were deleted from the Mac:
+- **All iOS/watchOS simulator runtimes + devices.** Reinstall the iOS runtime from Xcode → Settings → Components (≈8 GB); devices are recreated automatically. FitMe has no watchOS target.
+- **Xcode build output** (`.build/DerivedData`) and the **Swift package cache**. The next build re-fetches packages pinned in `Package.resolved`.
+- **`fitme-story/node_modules`** and the global npm download cache. Run `npm ci` in `fitme-story` (and `website/`, `dashboard/` as needed).
+- **Ollama auto-start** (`~/Library/LaunchAgents/homebrew.mxcl.ollama.plist` → `.disabled`). Re-enable only if needed: `brew services start ollama`.
+
+The project's Python venvs (`.build/venv`, `ai-engine/.venv`) and all `backups/` were kept. HADF Phase 2 raw data was committed to `.claude/shared/hadf/phase2-raw/` before the cleanup (PR #1272).
+
 1. **Re-enable automation.** `gh workflow enable` each workflow in §4; restore Dependabot limits; reload the launchd job. Rotate `WORKFLOW_PR_TOKEN` first if it has expired (cron PRs fail silently with a dead token; see `token-security-audit` notes in the 10-29 runbook).
 2. **Website analytics.** Re-add `NEXT_PUBLIC_GA_ID` in Vercel and restore `<GoogleAnalytics>` / `<SpeedInsights>` in `src/app/layout.tsx`, then deploy production.
 3. **Control Room passkeys + audit log.** Provision a new Upstash Redis via Vercel Marketplace (`vercel integration add upstash`; this auto-injects `KV_REST_API_*`), set `UCC_AUTH_MODE=both`, re-add the `crons` entry in `vercel.json`, deploy, then re-register passkeys (old registrations were lost with the store). Bootstrap flow: `docs/setup/ucc-passkey-auth-setup-guide.md`.
