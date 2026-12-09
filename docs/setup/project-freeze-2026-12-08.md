@@ -103,3 +103,22 @@ The project's Python venvs (`.build/venv`, `ai-engine/.venv`) and all `backups/`
 - AWS closure confirmation email (closed accounts can be reopened for 90 days).
 - Google Cloud billing console: confirm no residual balance from the 2026-07 → 11-17 suspension period.
 - Supabase: decide whether to delete the paused project (permanently disables the service-role key).
+
+## 7. Final review (2026-12-08, end of day)
+
+Live re-check of every layer after the freeze work above.
+
+**Verified OK**
+- Vercel: Hobby plan; `UCC_AUTH_MODE` set (Production + Preview), Control Room on Basic auth; 0 Vercel crons; no GA / Speed Insights on the live site; no `KV_*` / GA env vars.
+- Google Cloud: billing unlinked on all 4 projects; 0 user service-account keys; 0 API keys.
+- GitHub: 12/12 FT2 scheduled workflows disabled; Dependabot `open-pull-requests-limit: 0` (FT2); automated security-fix PRs disabled in FT2 + fitme-story (re-enable: `gh api -X PUT repos/Regevba/<repo>/automated-security-fixes`); freeze notices in all 6 READMEs (FT2, fitme-story, orchid, fitme-showcase, fittracker-backend, fittracker-ai).
+- Local: no FitMe / Ollama launchd jobs loaded; GA4 service-account JSON, `fittracker-ai/.env`, `fitme-story/.env.local`, HADF `.env.local.save*` backups and a June leaked `.env.production.local` in `backups/SSD-backup-2026-05-03/` deleted.
+- macOS: SIP, Gatekeeper, FileVault, firewall on; no MDM, sshd or screen sharing; no outbound sockets from shell/Python/Node/Ollama. Suggested (needs sudo, not applied): firewall stealth mode, remove the python3/ruby incoming-allow exceptions, turn off AirPlay Receiver (ports 5000/7000).
+- **External DevSSD (Crucial X10) failed `diskutil verifyVolume` (exit 8, overallocation).** Do not store or move project data on it until it is reformatted and passes verification.
+
+**Open at freeze**
+- **Railway was still serving** `fittracker-ai-production.up.railway.app/health` → 200 after it was reported offline. Operator must delete the Railway project (not just stop it) and confirm `/health` no longer answers. Nothing else depends on it: no GitHub secrets/variables or Vercel env vars reference Railway; only the iOS client URL (`FitTracker/AI/AIEngineClient.swift`) does, and it falls back to on-device logic.
+- **Open PRs:** 4 low-severity `minimatch 11.0.10` lockfile bumps left open (FT2 #1265 #1266 #1267, fitme-story #278). 8 others closed at freeze (FT2 #1222 #1226 #1227 #1230 #1235 #1252 — superseded ledger drafts + style-dictionary; fitme-story #272 #275) — branches kept, reopenable.
+- **Unpatched alerts:** FT2 has 16 high + 2 medium `tar` (fix ≥ 8.0.0, major bump) in `dashboard/` and `website/` lockfiles — build-time only, no Dependabot PR. Fix after thaw with a local build check.
+
+**Freeze PRs:** #1232 (runbook), #1270 (this doc + Dependabot stop), #1271 (local docs + final ledgers), #1272 (HADF Phase 2 raw), #1273 (§5.0), fitme-story #279 (GA / Speed Insights / cron removal).
