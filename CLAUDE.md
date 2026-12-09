@@ -1,5 +1,9 @@
 # FitMe (FitTracker2) — Project Rules
 
+> **🧊 PROJECT FROZEN (2026-12-08) — read this first.** All paid cloud services are shut down, credentials revoked, and scheduled jobs stopped. The public site stays live on Vercel Hobby. Full record + restart guide: [`docs/setup/project-freeze-2026-12-08.md`](docs/setup/project-freeze-2026-12-08.md).
+
+> While frozen: do not re-enable workflows, provision cloud resources, or create keys unless the operator explicitly thaws the project (restart guide §5). Upstash, Railway, the GA4 service-account key and all LLM keys no longer exist.
+
 > **Canonical repo location:** `/Users/regevbarak/Developer/FitMe/FitTracker2` (internal storage).
 >
 > **Consolidated 2026-07-07.** All project-connected folders were moved under a

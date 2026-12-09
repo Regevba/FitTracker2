@@ -18,7 +18,7 @@ updates:
       day: "monday"
       time: "06:00"
       timezone: "Etc/UTC"
-    open-pull-requests-limit: 5
+    open-pull-requests-limit: 0  # FROZEN 2026-12-08 (see docs/setup/project-freeze-2026-12-08.md)
     commit-message:
       prefix: "chore(ci)"
       include: "scope"
@@ -39,7 +39,7 @@ updates:
       day: "monday"
       time: "06:00"
       timezone: "Etc/UTC"
-    open-pull-requests-limit: 10
+    open-pull-requests-limit: 0  # FROZEN 2026-12-08 (see docs/setup/project-freeze-2026-12-08.md)
     commit-message:
       prefix: "chore(deps)"
       include: "scope"
@@ -71,7 +71,7 @@ updates:
       day: "monday"
       time: "06:00"
       timezone: "Etc/UTC"
-    open-pull-requests-limit: 5
+    open-pull-requests-limit: 0  # FROZEN 2026-12-08 (see docs/setup/project-freeze-2026-12-08.md)
     commit-message:
       prefix: "chore(deps)"
       include: "scope"
@@ -97,7 +97,7 @@ updates:
       day: "monday"
       time: "06:00"
       timezone: "Etc/UTC"
-    open-pull-requests-limit: 0
+    open-pull-requests-limit: 0  # FROZEN 2026-12-08 (see docs/setup/project-freeze-2026-12-08.md)
 
   - package-ecosystem: "npm"
     directory: "/dashboard"
@@ -106,4 +106,4 @@ updates:
       day: "monday"
       time: "06:00"
       timezone: "Etc/UTC"
-    open-pull-requests-limit: 0
+    open-pull-requests-limit: 0  # FROZEN 2026-12-08 (see docs/setup/project-freeze-2026-12-08.md)
