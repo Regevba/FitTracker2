@@ -7772,9 +7772,180 @@
       }
     },
     {
+      "date": "2026-10-27",
+      "generated_at": "2026-10-27T05:11:00Z",
+      "trigger": "manual",
+      "summary": {
+        "features_total": 132,
+        "features_post_v6": 98,
+        "features_pre_v6": 34,
+        "fully_adopted": 9,
+        "partial_adopted": 86,
+        "zero_adopted": 37,
+        "fully_adopted_post_v6": 9,
+        "tier_1_1_status": "partial"
+      },
+      "dimension_coverage": {
+        "timing_wall_time": {
+          "overall_present": 37,
+          "overall_percent": 28.0,
+          "post_v6_present": 37,
+          "post_v6_percent": 37.8,
+          "overall_instrumented": 18,
+          "overall_derived": 19,
+          "post_v6_instrumented": 18,
+          "post_v6_derived": 19
+        },
+        "per_phase_timing": {
+          "overall_present": 95,
+          "overall_percent": 72.0,
+          "post_v6_present": 92,
+          "post_v6_percent": 93.9,
+          "overall_instrumented": 95,
+          "overall_derived": 0,
+          "post_v6_instrumented": 92,
+          "post_v6_derived": 0
+        },
+        "cache_hits": {
+          "overall_present": 36,
+          "overall_percent": 27.3,
+          "post_v6_present": 35,
+          "post_v6_percent": 35.7,
+          "overall_instrumented": 36,
+          "overall_derived": 0,
+          "post_v6_instrumented": 35,
+          "post_v6_derived": 0
+        },
+        "cu_v2": {
+          "overall_present": 27,
+          "overall_percent": 20.5,
+          "post_v6_present": 27,
+          "post_v6_percent": 27.6,
+          "overall_instrumented": 27,
+          "overall_derived": 0,
+          "post_v6_instrumented": 27,
+          "post_v6_derived": 0
+        }
+      }
+    },
+    {
       "date": "2026-10-29",
-      "generated_at": "2026-10-29T12:55:57Z",
-      "trigger": "weekly_status",
+      "generated_at": "2026-10-29T04:01:20Z",
+      "trigger": "manual",
+      "summary": {
+        "features_total": 132,
+        "features_post_v6": 98,
+        "features_pre_v6": 34,
+        "fully_adopted": 9,
+        "partial_adopted": 86,
+        "zero_adopted": 37,
+        "fully_adopted_post_v6": 9,
+        "tier_1_1_status": "partial"
+      },
+      "dimension_coverage": {
+        "timing_wall_time": {
+          "overall_present": 37,
+          "overall_percent": 28.0,
+          "post_v6_present": 37,
+          "post_v6_percent": 37.8,
+          "overall_instrumented": 18,
+          "overall_derived": 19,
+          "post_v6_instrumented": 18,
+          "post_v6_derived": 19
+        },
+        "per_phase_timing": {
+          "overall_present": 95,
+          "overall_percent": 72.0,
+          "post_v6_present": 92,
+          "post_v6_percent": 93.9,
+          "overall_instrumented": 95,
+          "overall_derived": 0,
+          "post_v6_instrumented": 92,
+          "post_v6_derived": 0
+        },
+        "cache_hits": {
+          "overall_present": 36,
+          "overall_percent": 27.3,
+          "post_v6_present": 35,
+          "post_v6_percent": 35.7,
+          "overall_instrumented": 36,
+          "overall_derived": 0,
+          "post_v6_instrumented": 35,
+          "post_v6_derived": 0
+        },
+        "cu_v2": {
+          "overall_present": 27,
+          "overall_percent": 20.5,
+          "post_v6_present": 27,
+          "post_v6_percent": 27.6,
+          "overall_instrumented": 27,
+          "overall_derived": 0,
+          "post_v6_instrumented": 27,
+          "post_v6_derived": 0
+        }
+      }
+    },
+    {
+      "date": "2026-10-30",
+      "generated_at": "2026-10-30T04:39:39Z",
+      "trigger": "manual",
+      "summary": {
+        "features_total": 132,
+        "features_post_v6": 98,
+        "features_pre_v6": 34,
+        "fully_adopted": 9,
+        "partial_adopted": 86,
+        "zero_adopted": 37,
+        "fully_adopted_post_v6": 9,
+        "tier_1_1_status": "partial"
+      },
+      "dimension_coverage": {
+        "timing_wall_time": {
+          "overall_present": 37,
+          "overall_percent": 28.0,
+          "post_v6_present": 37,
+          "post_v6_percent": 37.8,
+          "overall_instrumented": 18,
+          "overall_derived": 19,
+          "post_v6_instrumented": 18,
+          "post_v6_derived": 19
+        },
+        "per_phase_timing": {
+          "overall_present": 95,
+          "overall_percent": 72.0,
+          "post_v6_present": 92,
+          "post_v6_percent": 93.9,
+          "overall_instrumented": 95,
+          "overall_derived": 0,
+          "post_v6_instrumented": 92,
+          "post_v6_derived": 0
+        },
+        "cache_hits": {
+          "overall_present": 36,
+          "overall_percent": 27.3,
+          "post_v6_present": 35,
+          "post_v6_percent": 35.7,
+          "overall_instrumented": 36,
+          "overall_derived": 0,
+          "post_v6_instrumented": 35,
+          "post_v6_derived": 0
+        },
+        "cu_v2": {
+          "overall_present": 27,
+          "overall_percent": 20.5,
+          "post_v6_present": 27,
+          "post_v6_percent": 27.6,
+          "overall_instrumented": 27,
+          "overall_derived": 0,
+          "post_v6_instrumented": 27,
+          "post_v6_derived": 0
+        }
+      }
+    },
+    {
+      "date": "2026-10-31",
+      "generated_at": "2026-10-31T04:04:40Z",
+      "trigger": "manual",
       "summary": {
         "features_total": 132,
         "features_post_v6": 98,
@@ -7830,8 +8001,293 @@
     },
     {
       "date": "2026-11-02",
-      "generated_at": "2026-11-02T05:12:31Z",
-      "trigger": "weekly_status",
+      "generated_at": "2026-11-02T05:03:44Z",
+      "trigger": "manual",
+      "summary": {
+        "features_total": 132,
+        "features_post_v6": 98,
+        "features_pre_v6": 34,
+        "fully_adopted": 9,
+        "partial_adopted": 86,
+        "zero_adopted": 37,
+        "fully_adopted_post_v6": 9,
+        "tier_1_1_status": "partial"
+      },
+      "dimension_coverage": {
+        "timing_wall_time": {
+          "overall_present": 37,
+          "overall_percent": 28.0,
+          "post_v6_present": 37,
+          "post_v6_percent": 37.8,
+          "overall_instrumented": 18,
+          "overall_derived": 19,
+          "post_v6_instrumented": 18,
+          "post_v6_derived": 19
+        },
+        "per_phase_timing": {
+          "overall_present": 95,
+          "overall_percent": 72.0,
+          "post_v6_present": 92,
+          "post_v6_percent": 93.9,
+          "overall_instrumented": 95,
+          "overall_derived": 0,
+          "post_v6_instrumented": 92,
+          "post_v6_derived": 0
+        },
+        "cache_hits": {
+          "overall_present": 36,
+          "overall_percent": 27.3,
+          "post_v6_present": 35,
+          "post_v6_percent": 35.7,
+          "overall_instrumented": 36,
+          "overall_derived": 0,
+          "post_v6_instrumented": 35,
+          "post_v6_derived": 0
+        },
+        "cu_v2": {
+          "overall_present": 27,
+          "overall_percent": 20.5,
+          "post_v6_present": 27,
+          "post_v6_percent": 27.6,
+          "overall_instrumented": 27,
+          "overall_derived": 0,
+          "post_v6_instrumented": 27,
+          "post_v6_derived": 0
+        }
+      }
+    },
+    {
+      "date": "2026-11-03",
+      "generated_at": "2026-11-03T05:14:32Z",
+      "trigger": "manual",
+      "summary": {
+        "features_total": 132,
+        "features_post_v6": 98,
+        "features_pre_v6": 34,
+        "fully_adopted": 9,
+        "partial_adopted": 86,
+        "zero_adopted": 37,
+        "fully_adopted_post_v6": 9,
+        "tier_1_1_status": "partial"
+      },
+      "dimension_coverage": {
+        "timing_wall_time": {
+          "overall_present": 37,
+          "overall_percent": 28.0,
+          "post_v6_present": 37,
+          "post_v6_percent": 37.8,
+          "overall_instrumented": 18,
+          "overall_derived": 19,
+          "post_v6_instrumented": 18,
+          "post_v6_derived": 19
+        },
+        "per_phase_timing": {
+          "overall_present": 95,
+          "overall_percent": 72.0,
+          "post_v6_present": 92,
+          "post_v6_percent": 93.9,
+          "overall_instrumented": 95,
+          "overall_derived": 0,
+          "post_v6_instrumented": 92,
+          "post_v6_derived": 0
+        },
+        "cache_hits": {
+          "overall_present": 36,
+          "overall_percent": 27.3,
+          "post_v6_present": 35,
+          "post_v6_percent": 35.7,
+          "overall_instrumented": 36,
+          "overall_derived": 0,
+          "post_v6_instrumented": 35,
+          "post_v6_derived": 0
+        },
+        "cu_v2": {
+          "overall_present": 27,
+          "overall_percent": 20.5,
+          "post_v6_present": 27,
+          "post_v6_percent": 27.6,
+          "overall_instrumented": 27,
+          "overall_derived": 0,
+          "post_v6_instrumented": 27,
+          "post_v6_derived": 0
+        }
+      }
+    },
+    {
+      "date": "2026-11-05",
+      "generated_at": "2026-11-05T05:26:26Z",
+      "trigger": "manual",
+      "summary": {
+        "features_total": 132,
+        "features_post_v6": 98,
+        "features_pre_v6": 34,
+        "fully_adopted": 9,
+        "partial_adopted": 86,
+        "zero_adopted": 37,
+        "fully_adopted_post_v6": 9,
+        "tier_1_1_status": "partial"
+      },
+      "dimension_coverage": {
+        "timing_wall_time": {
+          "overall_present": 37,
+          "overall_percent": 28.0,
+          "post_v6_present": 37,
+          "post_v6_percent": 37.8,
+          "overall_instrumented": 18,
+          "overall_derived": 19,
+          "post_v6_instrumented": 18,
+          "post_v6_derived": 19
+        },
+        "per_phase_timing": {
+          "overall_present": 95,
+          "overall_percent": 72.0,
+          "post_v6_present": 92,
+          "post_v6_percent": 93.9,
+          "overall_instrumented": 95,
+          "overall_derived": 0,
+          "post_v6_instrumented": 92,
+          "post_v6_derived": 0
+        },
+        "cache_hits": {
+          "overall_present": 36,
+          "overall_percent": 27.3,
+          "post_v6_present": 35,
+          "post_v6_percent": 35.7,
+          "overall_instrumented": 36,
+          "overall_derived": 0,
+          "post_v6_instrumented": 35,
+          "post_v6_derived": 0
+        },
+        "cu_v2": {
+          "overall_present": 27,
+          "overall_percent": 20.5,
+          "post_v6_present": 27,
+          "post_v6_percent": 27.6,
+          "overall_instrumented": 27,
+          "overall_derived": 0,
+          "post_v6_instrumented": 27,
+          "post_v6_derived": 0
+        }
+      }
+    },
+    {
+      "date": "2026-11-06",
+      "generated_at": "2026-11-06T05:14:47Z",
+      "trigger": "manual",
+      "summary": {
+        "features_total": 132,
+        "features_post_v6": 98,
+        "features_pre_v6": 34,
+        "fully_adopted": 9,
+        "partial_adopted": 86,
+        "zero_adopted": 37,
+        "fully_adopted_post_v6": 9,
+        "tier_1_1_status": "partial"
+      },
+      "dimension_coverage": {
+        "timing_wall_time": {
+          "overall_present": 37,
+          "overall_percent": 28.0,
+          "post_v6_present": 37,
+          "post_v6_percent": 37.8,
+          "overall_instrumented": 18,
+          "overall_derived": 19,
+          "post_v6_instrumented": 18,
+          "post_v6_derived": 19
+        },
+        "per_phase_timing": {
+          "overall_present": 95,
+          "overall_percent": 72.0,
+          "post_v6_present": 92,
+          "post_v6_percent": 93.9,
+          "overall_instrumented": 95,
+          "overall_derived": 0,
+          "post_v6_instrumented": 92,
+          "post_v6_derived": 0
+        },
+        "cache_hits": {
+          "overall_present": 36,
+          "overall_percent": 27.3,
+          "post_v6_present": 35,
+          "post_v6_percent": 35.7,
+          "overall_instrumented": 36,
+          "overall_derived": 0,
+          "post_v6_instrumented": 35,
+          "post_v6_derived": 0
+        },
+        "cu_v2": {
+          "overall_present": 27,
+          "overall_percent": 20.5,
+          "post_v6_present": 27,
+          "post_v6_percent": 27.6,
+          "overall_instrumented": 27,
+          "overall_derived": 0,
+          "post_v6_instrumented": 27,
+          "post_v6_derived": 0
+        }
+      }
+    },
+    {
+      "date": "2026-11-07",
+      "generated_at": "2026-11-07T07:00:00Z",
+      "trigger": "manual",
+      "summary": {
+        "features_total": 132,
+        "features_post_v6": 98,
+        "features_pre_v6": 34,
+        "fully_adopted": 9,
+        "partial_adopted": 86,
+        "zero_adopted": 37,
+        "fully_adopted_post_v6": 9,
+        "tier_1_1_status": "partial"
+      },
+      "dimension_coverage": {
+        "timing_wall_time": {
+          "overall_present": 37,
+          "overall_percent": 28.0,
+          "post_v6_present": 37,
+          "post_v6_percent": 37.8,
+          "overall_instrumented": 18,
+          "overall_derived": 19,
+          "post_v6_instrumented": 18,
+          "post_v6_derived": 19
+        },
+        "per_phase_timing": {
+          "overall_present": 95,
+          "overall_percent": 72.0,
+          "post_v6_present": 92,
+          "post_v6_percent": 93.9,
+          "overall_instrumented": 95,
+          "overall_derived": 0,
+          "post_v6_instrumented": 92,
+          "post_v6_derived": 0
+        },
+        "cache_hits": {
+          "overall_present": 36,
+          "overall_percent": 27.3,
+          "post_v6_present": 35,
+          "post_v6_percent": 35.7,
+          "overall_instrumented": 36,
+          "overall_derived": 0,
+          "post_v6_instrumented": 35,
+          "post_v6_derived": 0
+        },
+        "cu_v2": {
+          "overall_present": 27,
+          "overall_percent": 20.5,
+          "post_v6_present": 27,
+          "post_v6_percent": 27.6,
+          "overall_instrumented": 27,
+          "overall_derived": 0,
+          "post_v6_instrumented": 27,
+          "post_v6_derived": 0
+        }
+      }
+    },
+    {
+      "date": "2026-11-08",
+      "generated_at": "2026-11-08T12:30:15Z",
+      "trigger": "manual",
       "summary": {
         "features_total": 132,
         "features_post_v6": 98,
@@ -7887,8 +8343,236 @@
     },
     {
       "date": "2026-11-09",
-      "generated_at": "2026-11-09T05:13:17Z",
-      "trigger": "weekly_status",
+      "generated_at": "2026-11-09T04:06:42Z",
+      "trigger": "manual",
+      "summary": {
+        "features_total": 132,
+        "features_post_v6": 98,
+        "features_pre_v6": 34,
+        "fully_adopted": 9,
+        "partial_adopted": 86,
+        "zero_adopted": 37,
+        "fully_adopted_post_v6": 9,
+        "tier_1_1_status": "partial"
+      },
+      "dimension_coverage": {
+        "timing_wall_time": {
+          "overall_present": 37,
+          "overall_percent": 28.0,
+          "post_v6_present": 37,
+          "post_v6_percent": 37.8,
+          "overall_instrumented": 18,
+          "overall_derived": 19,
+          "post_v6_instrumented": 18,
+          "post_v6_derived": 19
+        },
+        "per_phase_timing": {
+          "overall_present": 95,
+          "overall_percent": 72.0,
+          "post_v6_present": 92,
+          "post_v6_percent": 93.9,
+          "overall_instrumented": 95,
+          "overall_derived": 0,
+          "post_v6_instrumented": 92,
+          "post_v6_derived": 0
+        },
+        "cache_hits": {
+          "overall_present": 36,
+          "overall_percent": 27.3,
+          "post_v6_present": 35,
+          "post_v6_percent": 35.7,
+          "overall_instrumented": 36,
+          "overall_derived": 0,
+          "post_v6_instrumented": 35,
+          "post_v6_derived": 0
+        },
+        "cu_v2": {
+          "overall_present": 27,
+          "overall_percent": 20.5,
+          "post_v6_present": 27,
+          "post_v6_percent": 27.6,
+          "overall_instrumented": 27,
+          "overall_derived": 0,
+          "post_v6_instrumented": 27,
+          "post_v6_derived": 0
+        }
+      }
+    },
+    {
+      "date": "2026-11-10",
+      "generated_at": "2026-11-10T05:02:44Z",
+      "trigger": "manual",
+      "summary": {
+        "features_total": 132,
+        "features_post_v6": 98,
+        "features_pre_v6": 34,
+        "fully_adopted": 9,
+        "partial_adopted": 86,
+        "zero_adopted": 37,
+        "fully_adopted_post_v6": 9,
+        "tier_1_1_status": "partial"
+      },
+      "dimension_coverage": {
+        "timing_wall_time": {
+          "overall_present": 37,
+          "overall_percent": 28.0,
+          "post_v6_present": 37,
+          "post_v6_percent": 37.8,
+          "overall_instrumented": 18,
+          "overall_derived": 19,
+          "post_v6_instrumented": 18,
+          "post_v6_derived": 19
+        },
+        "per_phase_timing": {
+          "overall_present": 95,
+          "overall_percent": 72.0,
+          "post_v6_present": 92,
+          "post_v6_percent": 93.9,
+          "overall_instrumented": 95,
+          "overall_derived": 0,
+          "post_v6_instrumented": 92,
+          "post_v6_derived": 0
+        },
+        "cache_hits": {
+          "overall_present": 36,
+          "overall_percent": 27.3,
+          "post_v6_present": 35,
+          "post_v6_percent": 35.7,
+          "overall_instrumented": 36,
+          "overall_derived": 0,
+          "post_v6_instrumented": 35,
+          "post_v6_derived": 0
+        },
+        "cu_v2": {
+          "overall_present": 27,
+          "overall_percent": 20.5,
+          "post_v6_present": 27,
+          "post_v6_percent": 27.6,
+          "overall_instrumented": 27,
+          "overall_derived": 0,
+          "post_v6_instrumented": 27,
+          "post_v6_derived": 0
+        }
+      }
+    },
+    {
+      "date": "2026-11-12",
+      "generated_at": "2026-11-12T04:50:18Z",
+      "trigger": "manual",
+      "summary": {
+        "features_total": 132,
+        "features_post_v6": 98,
+        "features_pre_v6": 34,
+        "fully_adopted": 9,
+        "partial_adopted": 86,
+        "zero_adopted": 37,
+        "fully_adopted_post_v6": 9,
+        "tier_1_1_status": "partial"
+      },
+      "dimension_coverage": {
+        "timing_wall_time": {
+          "overall_present": 37,
+          "overall_percent": 28.0,
+          "post_v6_present": 37,
+          "post_v6_percent": 37.8,
+          "overall_instrumented": 18,
+          "overall_derived": 19,
+          "post_v6_instrumented": 18,
+          "post_v6_derived": 19
+        },
+        "per_phase_timing": {
+          "overall_present": 95,
+          "overall_percent": 72.0,
+          "post_v6_present": 92,
+          "post_v6_percent": 93.9,
+          "overall_instrumented": 95,
+          "overall_derived": 0,
+          "post_v6_instrumented": 92,
+          "post_v6_derived": 0
+        },
+        "cache_hits": {
+          "overall_present": 36,
+          "overall_percent": 27.3,
+          "post_v6_present": 35,
+          "post_v6_percent": 35.7,
+          "overall_instrumented": 36,
+          "overall_derived": 0,
+          "post_v6_instrumented": 35,
+          "post_v6_derived": 0
+        },
+        "cu_v2": {
+          "overall_present": 27,
+          "overall_percent": 20.5,
+          "post_v6_present": 27,
+          "post_v6_percent": 27.6,
+          "overall_instrumented": 27,
+          "overall_derived": 0,
+          "post_v6_instrumented": 27,
+          "post_v6_derived": 0
+        }
+      }
+    },
+    {
+      "date": "2026-11-13",
+      "generated_at": "2026-11-13T05:38:11Z",
+      "trigger": "manual",
+      "summary": {
+        "features_total": 132,
+        "features_post_v6": 98,
+        "features_pre_v6": 34,
+        "fully_adopted": 9,
+        "partial_adopted": 86,
+        "zero_adopted": 37,
+        "fully_adopted_post_v6": 9,
+        "tier_1_1_status": "partial"
+      },
+      "dimension_coverage": {
+        "timing_wall_time": {
+          "overall_present": 37,
+          "overall_percent": 28.0,
+          "post_v6_present": 37,
+          "post_v6_percent": 37.8,
+          "overall_instrumented": 18,
+          "overall_derived": 19,
+          "post_v6_instrumented": 18,
+          "post_v6_derived": 19
+        },
+        "per_phase_timing": {
+          "overall_present": 95,
+          "overall_percent": 72.0,
+          "post_v6_present": 92,
+          "post_v6_percent": 93.9,
+          "overall_instrumented": 95,
+          "overall_derived": 0,
+          "post_v6_instrumented": 92,
+          "post_v6_derived": 0
+        },
+        "cache_hits": {
+          "overall_present": 36,
+          "overall_percent": 27.3,
+          "post_v6_present": 35,
+          "post_v6_percent": 35.7,
+          "overall_instrumented": 36,
+          "overall_derived": 0,
+          "post_v6_instrumented": 35,
+          "post_v6_derived": 0
+        },
+        "cu_v2": {
+          "overall_present": 27,
+          "overall_percent": 20.5,
+          "post_v6_present": 27,
+          "post_v6_percent": 27.6,
+          "overall_instrumented": 27,
+          "overall_derived": 0,
+          "post_v6_instrumented": 27,
+          "post_v6_derived": 0
+        }
+      }
+    },
+    {
+      "date": "2026-11-14",
+      "generated_at": "2026-11-14T04:25:54Z",
+      "trigger": "manual",
       "summary": {
         "features_total": 132,
         "features_post_v6": 98,
@@ -7944,8 +8628,293 @@
     },
     {
       "date": "2026-11-16",
-      "generated_at": "2026-11-16T13:28:20Z",
-      "trigger": "weekly_status",
+      "generated_at": "2026-11-16T05:30:01Z",
+      "trigger": "manual",
+      "summary": {
+        "features_total": 132,
+        "features_post_v6": 98,
+        "features_pre_v6": 34,
+        "fully_adopted": 9,
+        "partial_adopted": 86,
+        "zero_adopted": 37,
+        "fully_adopted_post_v6": 9,
+        "tier_1_1_status": "partial"
+      },
+      "dimension_coverage": {
+        "timing_wall_time": {
+          "overall_present": 37,
+          "overall_percent": 28.0,
+          "post_v6_present": 37,
+          "post_v6_percent": 37.8,
+          "overall_instrumented": 18,
+          "overall_derived": 19,
+          "post_v6_instrumented": 18,
+          "post_v6_derived": 19
+        },
+        "per_phase_timing": {
+          "overall_present": 95,
+          "overall_percent": 72.0,
+          "post_v6_present": 92,
+          "post_v6_percent": 93.9,
+          "overall_instrumented": 95,
+          "overall_derived": 0,
+          "post_v6_instrumented": 92,
+          "post_v6_derived": 0
+        },
+        "cache_hits": {
+          "overall_present": 36,
+          "overall_percent": 27.3,
+          "post_v6_present": 35,
+          "post_v6_percent": 35.7,
+          "overall_instrumented": 36,
+          "overall_derived": 0,
+          "post_v6_instrumented": 35,
+          "post_v6_derived": 0
+        },
+        "cu_v2": {
+          "overall_present": 27,
+          "overall_percent": 20.5,
+          "post_v6_present": 27,
+          "post_v6_percent": 27.6,
+          "overall_instrumented": 27,
+          "overall_derived": 0,
+          "post_v6_instrumented": 27,
+          "post_v6_derived": 0
+        }
+      }
+    },
+    {
+      "date": "2026-11-17",
+      "generated_at": "2026-11-17T04:08:44Z",
+      "trigger": "manual",
+      "summary": {
+        "features_total": 132,
+        "features_post_v6": 98,
+        "features_pre_v6": 34,
+        "fully_adopted": 9,
+        "partial_adopted": 86,
+        "zero_adopted": 37,
+        "fully_adopted_post_v6": 9,
+        "tier_1_1_status": "partial"
+      },
+      "dimension_coverage": {
+        "timing_wall_time": {
+          "overall_present": 37,
+          "overall_percent": 28.0,
+          "post_v6_present": 37,
+          "post_v6_percent": 37.8,
+          "overall_instrumented": 18,
+          "overall_derived": 19,
+          "post_v6_instrumented": 18,
+          "post_v6_derived": 19
+        },
+        "per_phase_timing": {
+          "overall_present": 95,
+          "overall_percent": 72.0,
+          "post_v6_present": 92,
+          "post_v6_percent": 93.9,
+          "overall_instrumented": 95,
+          "overall_derived": 0,
+          "post_v6_instrumented": 92,
+          "post_v6_derived": 0
+        },
+        "cache_hits": {
+          "overall_present": 36,
+          "overall_percent": 27.3,
+          "post_v6_present": 35,
+          "post_v6_percent": 35.7,
+          "overall_instrumented": 36,
+          "overall_derived": 0,
+          "post_v6_instrumented": 35,
+          "post_v6_derived": 0
+        },
+        "cu_v2": {
+          "overall_present": 27,
+          "overall_percent": 20.5,
+          "post_v6_present": 27,
+          "post_v6_percent": 27.6,
+          "overall_instrumented": 27,
+          "overall_derived": 0,
+          "post_v6_instrumented": 27,
+          "post_v6_derived": 0
+        }
+      }
+    },
+    {
+      "date": "2026-11-18",
+      "generated_at": "2026-11-18T04:04:25Z",
+      "trigger": "manual",
+      "summary": {
+        "features_total": 132,
+        "features_post_v6": 98,
+        "features_pre_v6": 34,
+        "fully_adopted": 9,
+        "partial_adopted": 86,
+        "zero_adopted": 37,
+        "fully_adopted_post_v6": 9,
+        "tier_1_1_status": "partial"
+      },
+      "dimension_coverage": {
+        "timing_wall_time": {
+          "overall_present": 37,
+          "overall_percent": 28.0,
+          "post_v6_present": 37,
+          "post_v6_percent": 37.8,
+          "overall_instrumented": 18,
+          "overall_derived": 19,
+          "post_v6_instrumented": 18,
+          "post_v6_derived": 19
+        },
+        "per_phase_timing": {
+          "overall_present": 95,
+          "overall_percent": 72.0,
+          "post_v6_present": 92,
+          "post_v6_percent": 93.9,
+          "overall_instrumented": 95,
+          "overall_derived": 0,
+          "post_v6_instrumented": 92,
+          "post_v6_derived": 0
+        },
+        "cache_hits": {
+          "overall_present": 36,
+          "overall_percent": 27.3,
+          "post_v6_present": 35,
+          "post_v6_percent": 35.7,
+          "overall_instrumented": 36,
+          "overall_derived": 0,
+          "post_v6_instrumented": 35,
+          "post_v6_derived": 0
+        },
+        "cu_v2": {
+          "overall_present": 27,
+          "overall_percent": 20.5,
+          "post_v6_present": 27,
+          "post_v6_percent": 27.6,
+          "overall_instrumented": 27,
+          "overall_derived": 0,
+          "post_v6_instrumented": 27,
+          "post_v6_derived": 0
+        }
+      }
+    },
+    {
+      "date": "2026-11-19",
+      "generated_at": "2026-11-19T04:44:42Z",
+      "trigger": "manual",
+      "summary": {
+        "features_total": 132,
+        "features_post_v6": 98,
+        "features_pre_v6": 34,
+        "fully_adopted": 9,
+        "partial_adopted": 86,
+        "zero_adopted": 37,
+        "fully_adopted_post_v6": 9,
+        "tier_1_1_status": "partial"
+      },
+      "dimension_coverage": {
+        "timing_wall_time": {
+          "overall_present": 37,
+          "overall_percent": 28.0,
+          "post_v6_present": 37,
+          "post_v6_percent": 37.8,
+          "overall_instrumented": 18,
+          "overall_derived": 19,
+          "post_v6_instrumented": 18,
+          "post_v6_derived": 19
+        },
+        "per_phase_timing": {
+          "overall_present": 95,
+          "overall_percent": 72.0,
+          "post_v6_present": 92,
+          "post_v6_percent": 93.9,
+          "overall_instrumented": 95,
+          "overall_derived": 0,
+          "post_v6_instrumented": 92,
+          "post_v6_derived": 0
+        },
+        "cache_hits": {
+          "overall_present": 36,
+          "overall_percent": 27.3,
+          "post_v6_present": 35,
+          "post_v6_percent": 35.7,
+          "overall_instrumented": 36,
+          "overall_derived": 0,
+          "post_v6_instrumented": 35,
+          "post_v6_derived": 0
+        },
+        "cu_v2": {
+          "overall_present": 27,
+          "overall_percent": 20.5,
+          "post_v6_present": 27,
+          "post_v6_percent": 27.6,
+          "overall_instrumented": 27,
+          "overall_derived": 0,
+          "post_v6_instrumented": 27,
+          "post_v6_derived": 0
+        }
+      }
+    },
+    {
+      "date": "2026-11-20",
+      "generated_at": "2026-11-20T05:25:47Z",
+      "trigger": "manual",
+      "summary": {
+        "features_total": 132,
+        "features_post_v6": 98,
+        "features_pre_v6": 34,
+        "fully_adopted": 9,
+        "partial_adopted": 86,
+        "zero_adopted": 37,
+        "fully_adopted_post_v6": 9,
+        "tier_1_1_status": "partial"
+      },
+      "dimension_coverage": {
+        "timing_wall_time": {
+          "overall_present": 37,
+          "overall_percent": 28.0,
+          "post_v6_present": 37,
+          "post_v6_percent": 37.8,
+          "overall_instrumented": 18,
+          "overall_derived": 19,
+          "post_v6_instrumented": 18,
+          "post_v6_derived": 19
+        },
+        "per_phase_timing": {
+          "overall_present": 95,
+          "overall_percent": 72.0,
+          "post_v6_present": 92,
+          "post_v6_percent": 93.9,
+          "overall_instrumented": 95,
+          "overall_derived": 0,
+          "post_v6_instrumented": 92,
+          "post_v6_derived": 0
+        },
+        "cache_hits": {
+          "overall_present": 36,
+          "overall_percent": 27.3,
+          "post_v6_present": 35,
+          "post_v6_percent": 35.7,
+          "overall_instrumented": 36,
+          "overall_derived": 0,
+          "post_v6_instrumented": 35,
+          "post_v6_derived": 0
+        },
+        "cu_v2": {
+          "overall_present": 27,
+          "overall_percent": 20.5,
+          "post_v6_present": 27,
+          "post_v6_percent": 27.6,
+          "overall_instrumented": 27,
+          "overall_derived": 0,
+          "post_v6_instrumented": 27,
+          "post_v6_derived": 0
+        }
+      }
+    },
+    {
+      "date": "2026-11-21",
+      "generated_at": "2026-11-21T05:22:18Z",
+      "trigger": "manual",
       "summary": {
         "features_total": 132,
         "features_post_v6": 98,
@@ -8001,8 +8970,236 @@
     },
     {
       "date": "2026-11-23",
-      "generated_at": "2026-11-23T05:13:36Z",
-      "trigger": "weekly_status",
+      "generated_at": "2026-11-23T04:48:26Z",
+      "trigger": "manual",
+      "summary": {
+        "features_total": 132,
+        "features_post_v6": 98,
+        "features_pre_v6": 34,
+        "fully_adopted": 9,
+        "partial_adopted": 86,
+        "zero_adopted": 37,
+        "fully_adopted_post_v6": 9,
+        "tier_1_1_status": "partial"
+      },
+      "dimension_coverage": {
+        "timing_wall_time": {
+          "overall_present": 37,
+          "overall_percent": 28.0,
+          "post_v6_present": 37,
+          "post_v6_percent": 37.8,
+          "overall_instrumented": 18,
+          "overall_derived": 19,
+          "post_v6_instrumented": 18,
+          "post_v6_derived": 19
+        },
+        "per_phase_timing": {
+          "overall_present": 95,
+          "overall_percent": 72.0,
+          "post_v6_present": 92,
+          "post_v6_percent": 93.9,
+          "overall_instrumented": 95,
+          "overall_derived": 0,
+          "post_v6_instrumented": 92,
+          "post_v6_derived": 0
+        },
+        "cache_hits": {
+          "overall_present": 36,
+          "overall_percent": 27.3,
+          "post_v6_present": 35,
+          "post_v6_percent": 35.7,
+          "overall_instrumented": 36,
+          "overall_derived": 0,
+          "post_v6_instrumented": 35,
+          "post_v6_derived": 0
+        },
+        "cu_v2": {
+          "overall_present": 27,
+          "overall_percent": 20.5,
+          "post_v6_present": 27,
+          "post_v6_percent": 27.6,
+          "overall_instrumented": 27,
+          "overall_derived": 0,
+          "post_v6_instrumented": 27,
+          "post_v6_derived": 0
+        }
+      }
+    },
+    {
+      "date": "2026-11-24",
+      "generated_at": "2026-11-24T05:28:05Z",
+      "trigger": "manual",
+      "summary": {
+        "features_total": 132,
+        "features_post_v6": 98,
+        "features_pre_v6": 34,
+        "fully_adopted": 9,
+        "partial_adopted": 86,
+        "zero_adopted": 37,
+        "fully_adopted_post_v6": 9,
+        "tier_1_1_status": "partial"
+      },
+      "dimension_coverage": {
+        "timing_wall_time": {
+          "overall_present": 37,
+          "overall_percent": 28.0,
+          "post_v6_present": 37,
+          "post_v6_percent": 37.8,
+          "overall_instrumented": 18,
+          "overall_derived": 19,
+          "post_v6_instrumented": 18,
+          "post_v6_derived": 19
+        },
+        "per_phase_timing": {
+          "overall_present": 95,
+          "overall_percent": 72.0,
+          "post_v6_present": 92,
+          "post_v6_percent": 93.9,
+          "overall_instrumented": 95,
+          "overall_derived": 0,
+          "post_v6_instrumented": 92,
+          "post_v6_derived": 0
+        },
+        "cache_hits": {
+          "overall_present": 36,
+          "overall_percent": 27.3,
+          "post_v6_present": 35,
+          "post_v6_percent": 35.7,
+          "overall_instrumented": 36,
+          "overall_derived": 0,
+          "post_v6_instrumented": 35,
+          "post_v6_derived": 0
+        },
+        "cu_v2": {
+          "overall_present": 27,
+          "overall_percent": 20.5,
+          "post_v6_present": 27,
+          "post_v6_percent": 27.6,
+          "overall_instrumented": 27,
+          "overall_derived": 0,
+          "post_v6_instrumented": 27,
+          "post_v6_derived": 0
+        }
+      }
+    },
+    {
+      "date": "2026-11-26",
+      "generated_at": "2026-11-26T05:09:31Z",
+      "trigger": "manual",
+      "summary": {
+        "features_total": 132,
+        "features_post_v6": 98,
+        "features_pre_v6": 34,
+        "fully_adopted": 9,
+        "partial_adopted": 86,
+        "zero_adopted": 37,
+        "fully_adopted_post_v6": 9,
+        "tier_1_1_status": "partial"
+      },
+      "dimension_coverage": {
+        "timing_wall_time": {
+          "overall_present": 37,
+          "overall_percent": 28.0,
+          "post_v6_present": 37,
+          "post_v6_percent": 37.8,
+          "overall_instrumented": 18,
+          "overall_derived": 19,
+          "post_v6_instrumented": 18,
+          "post_v6_derived": 19
+        },
+        "per_phase_timing": {
+          "overall_present": 95,
+          "overall_percent": 72.0,
+          "post_v6_present": 92,
+          "post_v6_percent": 93.9,
+          "overall_instrumented": 95,
+          "overall_derived": 0,
+          "post_v6_instrumented": 92,
+          "post_v6_derived": 0
+        },
+        "cache_hits": {
+          "overall_present": 36,
+          "overall_percent": 27.3,
+          "post_v6_present": 35,
+          "post_v6_percent": 35.7,
+          "overall_instrumented": 36,
+          "overall_derived": 0,
+          "post_v6_instrumented": 35,
+          "post_v6_derived": 0
+        },
+        "cu_v2": {
+          "overall_present": 27,
+          "overall_percent": 20.5,
+          "post_v6_present": 27,
+          "post_v6_percent": 27.6,
+          "overall_instrumented": 27,
+          "overall_derived": 0,
+          "post_v6_instrumented": 27,
+          "post_v6_derived": 0
+        }
+      }
+    },
+    {
+      "date": "2026-11-28",
+      "generated_at": "2026-11-28T04:34:36Z",
+      "trigger": "manual",
+      "summary": {
+        "features_total": 132,
+        "features_post_v6": 98,
+        "features_pre_v6": 34,
+        "fully_adopted": 9,
+        "partial_adopted": 86,
+        "zero_adopted": 37,
+        "fully_adopted_post_v6": 9,
+        "tier_1_1_status": "partial"
+      },
+      "dimension_coverage": {
+        "timing_wall_time": {
+          "overall_present": 37,
+          "overall_percent": 28.0,
+          "post_v6_present": 37,
+          "post_v6_percent": 37.8,
+          "overall_instrumented": 18,
+          "overall_derived": 19,
+          "post_v6_instrumented": 18,
+          "post_v6_derived": 19
+        },
+        "per_phase_timing": {
+          "overall_present": 95,
+          "overall_percent": 72.0,
+          "post_v6_present": 92,
+          "post_v6_percent": 93.9,
+          "overall_instrumented": 95,
+          "overall_derived": 0,
+          "post_v6_instrumented": 92,
+          "post_v6_derived": 0
+        },
+        "cache_hits": {
+          "overall_present": 36,
+          "overall_percent": 27.3,
+          "post_v6_present": 35,
+          "post_v6_percent": 35.7,
+          "overall_instrumented": 36,
+          "overall_derived": 0,
+          "post_v6_instrumented": 35,
+          "post_v6_derived": 0
+        },
+        "cu_v2": {
+          "overall_present": 27,
+          "overall_percent": 20.5,
+          "post_v6_present": 27,
+          "post_v6_percent": 27.6,
+          "overall_instrumented": 27,
+          "overall_derived": 0,
+          "post_v6_instrumented": 27,
+          "post_v6_derived": 0
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "generated_at": "2026-11-29T04:12:53Z",
+      "trigger": "manual",
       "summary": {
         "features_total": 132,
         "features_post_v6": 98,
@@ -8058,8 +9255,464 @@
     },
     {
       "date": "2026-11-30",
-      "generated_at": "2026-11-30T05:13:58Z",
-      "trigger": "weekly_status",
+      "generated_at": "2026-11-30T05:35:42Z",
+      "trigger": "manual",
+      "summary": {
+        "features_total": 132,
+        "features_post_v6": 98,
+        "features_pre_v6": 34,
+        "fully_adopted": 9,
+        "partial_adopted": 86,
+        "zero_adopted": 37,
+        "fully_adopted_post_v6": 9,
+        "tier_1_1_status": "partial"
+      },
+      "dimension_coverage": {
+        "timing_wall_time": {
+          "overall_present": 37,
+          "overall_percent": 28.0,
+          "post_v6_present": 37,
+          "post_v6_percent": 37.8,
+          "overall_instrumented": 18,
+          "overall_derived": 19,
+          "post_v6_instrumented": 18,
+          "post_v6_derived": 19
+        },
+        "per_phase_timing": {
+          "overall_present": 95,
+          "overall_percent": 72.0,
+          "post_v6_present": 92,
+          "post_v6_percent": 93.9,
+          "overall_instrumented": 95,
+          "overall_derived": 0,
+          "post_v6_instrumented": 92,
+          "post_v6_derived": 0
+        },
+        "cache_hits": {
+          "overall_present": 36,
+          "overall_percent": 27.3,
+          "post_v6_present": 35,
+          "post_v6_percent": 35.7,
+          "overall_instrumented": 36,
+          "overall_derived": 0,
+          "post_v6_instrumented": 35,
+          "post_v6_derived": 0
+        },
+        "cu_v2": {
+          "overall_present": 27,
+          "overall_percent": 20.5,
+          "post_v6_present": 27,
+          "post_v6_percent": 27.6,
+          "overall_instrumented": 27,
+          "overall_derived": 0,
+          "post_v6_instrumented": 27,
+          "post_v6_derived": 0
+        }
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "generated_at": "2026-12-01T04:39:28Z",
+      "trigger": "manual",
+      "summary": {
+        "features_total": 132,
+        "features_post_v6": 98,
+        "features_pre_v6": 34,
+        "fully_adopted": 9,
+        "partial_adopted": 86,
+        "zero_adopted": 37,
+        "fully_adopted_post_v6": 9,
+        "tier_1_1_status": "partial"
+      },
+      "dimension_coverage": {
+        "timing_wall_time": {
+          "overall_present": 37,
+          "overall_percent": 28.0,
+          "post_v6_present": 37,
+          "post_v6_percent": 37.8,
+          "overall_instrumented": 18,
+          "overall_derived": 19,
+          "post_v6_instrumented": 18,
+          "post_v6_derived": 19
+        },
+        "per_phase_timing": {
+          "overall_present": 95,
+          "overall_percent": 72.0,
+          "post_v6_present": 92,
+          "post_v6_percent": 93.9,
+          "overall_instrumented": 95,
+          "overall_derived": 0,
+          "post_v6_instrumented": 92,
+          "post_v6_derived": 0
+        },
+        "cache_hits": {
+          "overall_present": 36,
+          "overall_percent": 27.3,
+          "post_v6_present": 35,
+          "post_v6_percent": 35.7,
+          "overall_instrumented": 36,
+          "overall_derived": 0,
+          "post_v6_instrumented": 35,
+          "post_v6_derived": 0
+        },
+        "cu_v2": {
+          "overall_present": 27,
+          "overall_percent": 20.5,
+          "post_v6_present": 27,
+          "post_v6_percent": 27.6,
+          "overall_instrumented": 27,
+          "overall_derived": 0,
+          "post_v6_instrumented": 27,
+          "post_v6_derived": 0
+        }
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "generated_at": "2026-12-02T05:02:26Z",
+      "trigger": "manual",
+      "summary": {
+        "features_total": 132,
+        "features_post_v6": 98,
+        "features_pre_v6": 34,
+        "fully_adopted": 9,
+        "partial_adopted": 86,
+        "zero_adopted": 37,
+        "fully_adopted_post_v6": 9,
+        "tier_1_1_status": "partial"
+      },
+      "dimension_coverage": {
+        "timing_wall_time": {
+          "overall_present": 37,
+          "overall_percent": 28.0,
+          "post_v6_present": 37,
+          "post_v6_percent": 37.8,
+          "overall_instrumented": 18,
+          "overall_derived": 19,
+          "post_v6_instrumented": 18,
+          "post_v6_derived": 19
+        },
+        "per_phase_timing": {
+          "overall_present": 95,
+          "overall_percent": 72.0,
+          "post_v6_present": 92,
+          "post_v6_percent": 93.9,
+          "overall_instrumented": 95,
+          "overall_derived": 0,
+          "post_v6_instrumented": 92,
+          "post_v6_derived": 0
+        },
+        "cache_hits": {
+          "overall_present": 36,
+          "overall_percent": 27.3,
+          "post_v6_present": 35,
+          "post_v6_percent": 35.7,
+          "overall_instrumented": 36,
+          "overall_derived": 0,
+          "post_v6_instrumented": 35,
+          "post_v6_derived": 0
+        },
+        "cu_v2": {
+          "overall_present": 27,
+          "overall_percent": 20.5,
+          "post_v6_present": 27,
+          "post_v6_percent": 27.6,
+          "overall_instrumented": 27,
+          "overall_derived": 0,
+          "post_v6_instrumented": 27,
+          "post_v6_derived": 0
+        }
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "generated_at": "2026-12-03T04:48:20Z",
+      "trigger": "manual",
+      "summary": {
+        "features_total": 132,
+        "features_post_v6": 98,
+        "features_pre_v6": 34,
+        "fully_adopted": 9,
+        "partial_adopted": 86,
+        "zero_adopted": 37,
+        "fully_adopted_post_v6": 9,
+        "tier_1_1_status": "partial"
+      },
+      "dimension_coverage": {
+        "timing_wall_time": {
+          "overall_present": 37,
+          "overall_percent": 28.0,
+          "post_v6_present": 37,
+          "post_v6_percent": 37.8,
+          "overall_instrumented": 18,
+          "overall_derived": 19,
+          "post_v6_instrumented": 18,
+          "post_v6_derived": 19
+        },
+        "per_phase_timing": {
+          "overall_present": 95,
+          "overall_percent": 72.0,
+          "post_v6_present": 92,
+          "post_v6_percent": 93.9,
+          "overall_instrumented": 95,
+          "overall_derived": 0,
+          "post_v6_instrumented": 92,
+          "post_v6_derived": 0
+        },
+        "cache_hits": {
+          "overall_present": 36,
+          "overall_percent": 27.3,
+          "post_v6_present": 35,
+          "post_v6_percent": 35.7,
+          "overall_instrumented": 36,
+          "overall_derived": 0,
+          "post_v6_instrumented": 35,
+          "post_v6_derived": 0
+        },
+        "cu_v2": {
+          "overall_present": 27,
+          "overall_percent": 20.5,
+          "post_v6_present": 27,
+          "post_v6_percent": 27.6,
+          "overall_instrumented": 27,
+          "overall_derived": 0,
+          "post_v6_instrumented": 27,
+          "post_v6_derived": 0
+        }
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "generated_at": "2026-12-04T05:26:22Z",
+      "trigger": "manual",
+      "summary": {
+        "features_total": 132,
+        "features_post_v6": 98,
+        "features_pre_v6": 34,
+        "fully_adopted": 9,
+        "partial_adopted": 86,
+        "zero_adopted": 37,
+        "fully_adopted_post_v6": 9,
+        "tier_1_1_status": "partial"
+      },
+      "dimension_coverage": {
+        "timing_wall_time": {
+          "overall_present": 37,
+          "overall_percent": 28.0,
+          "post_v6_present": 37,
+          "post_v6_percent": 37.8,
+          "overall_instrumented": 18,
+          "overall_derived": 19,
+          "post_v6_instrumented": 18,
+          "post_v6_derived": 19
+        },
+        "per_phase_timing": {
+          "overall_present": 95,
+          "overall_percent": 72.0,
+          "post_v6_present": 92,
+          "post_v6_percent": 93.9,
+          "overall_instrumented": 95,
+          "overall_derived": 0,
+          "post_v6_instrumented": 92,
+          "post_v6_derived": 0
+        },
+        "cache_hits": {
+          "overall_present": 36,
+          "overall_percent": 27.3,
+          "post_v6_present": 35,
+          "post_v6_percent": 35.7,
+          "overall_instrumented": 36,
+          "overall_derived": 0,
+          "post_v6_instrumented": 35,
+          "post_v6_derived": 0
+        },
+        "cu_v2": {
+          "overall_present": 27,
+          "overall_percent": 20.5,
+          "post_v6_present": 27,
+          "post_v6_percent": 27.6,
+          "overall_instrumented": 27,
+          "overall_derived": 0,
+          "post_v6_instrumented": 27,
+          "post_v6_derived": 0
+        }
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "generated_at": "2026-12-05T04:34:14Z",
+      "trigger": "manual",
+      "summary": {
+        "features_total": 132,
+        "features_post_v6": 98,
+        "features_pre_v6": 34,
+        "fully_adopted": 9,
+        "partial_adopted": 86,
+        "zero_adopted": 37,
+        "fully_adopted_post_v6": 9,
+        "tier_1_1_status": "partial"
+      },
+      "dimension_coverage": {
+        "timing_wall_time": {
+          "overall_present": 37,
+          "overall_percent": 28.0,
+          "post_v6_present": 37,
+          "post_v6_percent": 37.8,
+          "overall_instrumented": 18,
+          "overall_derived": 19,
+          "post_v6_instrumented": 18,
+          "post_v6_derived": 19
+        },
+        "per_phase_timing": {
+          "overall_present": 95,
+          "overall_percent": 72.0,
+          "post_v6_present": 92,
+          "post_v6_percent": 93.9,
+          "overall_instrumented": 95,
+          "overall_derived": 0,
+          "post_v6_instrumented": 92,
+          "post_v6_derived": 0
+        },
+        "cache_hits": {
+          "overall_present": 36,
+          "overall_percent": 27.3,
+          "post_v6_present": 35,
+          "post_v6_percent": 35.7,
+          "overall_instrumented": 36,
+          "overall_derived": 0,
+          "post_v6_instrumented": 35,
+          "post_v6_derived": 0
+        },
+        "cu_v2": {
+          "overall_present": 27,
+          "overall_percent": 20.5,
+          "post_v6_present": 27,
+          "post_v6_percent": 27.6,
+          "overall_instrumented": 27,
+          "overall_derived": 0,
+          "post_v6_instrumented": 27,
+          "post_v6_derived": 0
+        }
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "generated_at": "2026-12-06T04:38:58Z",
+      "trigger": "manual",
+      "summary": {
+        "features_total": 132,
+        "features_post_v6": 98,
+        "features_pre_v6": 34,
+        "fully_adopted": 9,
+        "partial_adopted": 86,
+        "zero_adopted": 37,
+        "fully_adopted_post_v6": 9,
+        "tier_1_1_status": "partial"
+      },
+      "dimension_coverage": {
+        "timing_wall_time": {
+          "overall_present": 37,
+          "overall_percent": 28.0,
+          "post_v6_present": 37,
+          "post_v6_percent": 37.8,
+          "overall_instrumented": 18,
+          "overall_derived": 19,
+          "post_v6_instrumented": 18,
+          "post_v6_derived": 19
+        },
+        "per_phase_timing": {
+          "overall_present": 95,
+          "overall_percent": 72.0,
+          "post_v6_present": 92,
+          "post_v6_percent": 93.9,
+          "overall_instrumented": 95,
+          "overall_derived": 0,
+          "post_v6_instrumented": 92,
+          "post_v6_derived": 0
+        },
+        "cache_hits": {
+          "overall_present": 36,
+          "overall_percent": 27.3,
+          "post_v6_present": 35,
+          "post_v6_percent": 35.7,
+          "overall_instrumented": 36,
+          "overall_derived": 0,
+          "post_v6_instrumented": 35,
+          "post_v6_derived": 0
+        },
+        "cu_v2": {
+          "overall_present": 27,
+          "overall_percent": 20.5,
+          "post_v6_present": 27,
+          "post_v6_percent": 27.6,
+          "overall_instrumented": 27,
+          "overall_derived": 0,
+          "post_v6_instrumented": 27,
+          "post_v6_derived": 0
+        }
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "generated_at": "2026-12-07T04:50:28Z",
+      "trigger": "manual",
+      "summary": {
+        "features_total": 132,
+        "features_post_v6": 98,
+        "features_pre_v6": 34,
+        "fully_adopted": 9,
+        "partial_adopted": 86,
+        "zero_adopted": 37,
+        "fully_adopted_post_v6": 9,
+        "tier_1_1_status": "partial"
+      },
+      "dimension_coverage": {
+        "timing_wall_time": {
+          "overall_present": 37,
+          "overall_percent": 28.0,
+          "post_v6_present": 37,
+          "post_v6_percent": 37.8,
+          "overall_instrumented": 18,
+          "overall_derived": 19,
+          "post_v6_instrumented": 18,
+          "post_v6_derived": 19
+        },
+        "per_phase_timing": {
+          "overall_present": 95,
+          "overall_percent": 72.0,
+          "post_v6_present": 92,
+          "post_v6_percent": 93.9,
+          "overall_instrumented": 95,
+          "overall_derived": 0,
+          "post_v6_instrumented": 92,
+          "post_v6_derived": 0
+        },
+        "cache_hits": {
+          "overall_present": 36,
+          "overall_percent": 27.3,
+          "post_v6_present": 35,
+          "post_v6_percent": 35.7,
+          "overall_instrumented": 36,
+          "overall_derived": 0,
+          "post_v6_instrumented": 35,
+          "post_v6_derived": 0
+        },
+        "cu_v2": {
+          "overall_present": 27,
+          "overall_percent": 20.5,
+          "post_v6_present": 27,
+          "post_v6_percent": 27.6,
+          "overall_instrumented": 27,
+          "overall_derived": 0,
+          "post_v6_instrumented": 27,
+          "post_v6_derived": 0
+        }
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "generated_at": "2026-12-08T05:42:44Z",
+      "trigger": "manual",
       "summary": {
         "features_total": 132,
         "features_post_v6": 98,
@@ -8114,5 +9767,5 @@
       }
     }
   ],
-  "updated": "2026-11-30T05:13:58Z"
+  "updated": "2026-12-07T05:13:33Z"
 }
