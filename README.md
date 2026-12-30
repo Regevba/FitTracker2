@@ -5,6 +5,8 @@
 
 # FitMe
 
+> **Status: closed.** FitMe is a personal learning project by Regev Barak, built with OpenAI Codex and Claude Code from February to October 2026. The app was never released and has no users. In these documents, "shipped" means finished and merged into the code.
+>
 > **🧊 PROJECT FROZEN (2026-12-08).** All paid cloud services are shut down, credentials revoked, and scheduled jobs stopped. The public site stays live on Vercel Hobby. Full record + restart guide: [`docs/setup/project-freeze-2026-12-08.md`](docs/setup/project-freeze-2026-12-08.md).
 
 **The iPhone-first fitness command center that unifies training, nutrition, recovery, and body composition into a single privacy-first experience — powered by federated AI.**

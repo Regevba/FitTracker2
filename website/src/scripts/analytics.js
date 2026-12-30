@@ -6,7 +6,7 @@ const GA_MEASUREMENT_ID = 'G-XXXXXXXXXX'; // Replace with actual GA4 ID
 // Track CTA clicks
 function trackCTA(element) {
   const location = element.dataset.cta || 'unknown';
-  const type = element.dataset.ctaType || 'app_store';
+  const type = element.dataset.ctaType || 'github';
   if (typeof gtag === 'function') {
     gtag('event', 'cta_click', {
       cta_location: location,
