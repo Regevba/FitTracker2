@@ -1,12 +1,12 @@
 # FitMe Marketing Website
 
-Pre-launch marketing site for the FitMe iOS app.
+Concept marketing page for the FitMe iOS app. FitMe is a closed personal learning project: the app was never released and has no users, and this page is not deployed.
 
 ## Stack
 
 - **Framework:** Astro
 - **Styling:** Tailwind CSS
-- **Hosting:** Vercel (not yet the primary deployed surface)
+- **Hosting:** none (built for Vercel, not deployed)
 
 ## Sections
 
@@ -16,17 +16,11 @@ Pre-launch marketing site for the FitMe iOS app.
 - How It Works (3-step flow)
 - Privacy & Security
 - FAQ
-- App Store CTA
+- Link to the code on GitHub
 
 ## Status
 
-The website code builds successfully but has **launch blockers**:
-
-- Placeholder GA4 measurement IDs
-- Placeholder App Store links
-- Unverified aggregate-rating structured data
-
-The canonical Vercel project (`fit-tracker2`) currently serves the operations dashboard from `dashboard/`. The marketing website will replace it as the primary public surface once launch blockers are resolved.
+The project is closed and this page is not deployed. The code builds; the GA4 measurement ID is a placeholder.
 
 ## Development
 
